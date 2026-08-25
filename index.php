@@ -66,7 +66,7 @@ switch($rota){
         listarCategorias($con);
         break;
     case "precomedio":
-        MediaPreco($con);
+        PrecoMedio($con);
         break;
     case "mediatempo":
         MediaTempo($con);
